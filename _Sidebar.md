@@ -1,2 +1,4 @@
 ** bom dia 
-# brasil sai na frende da corrida econamica
+# brasil sai na frende na corrida pela Econamica,
+livre!
+## Nossa Economia vai supera todos as outras Ecomímica.### E voce
